@@ -282,9 +282,8 @@ body {
   border-bottom: none;
 }
 
-.noResults {
+#noResults {
   display: none;
-  
 }
 @media (max-width: 768px) {
   #nav {

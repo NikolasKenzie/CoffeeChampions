@@ -1,134 +1,143 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="style/cart.css" rel="stylesheet">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="style/cart.css" rel="stylesheet" />
+    <script src="js/jquery-4.1.0.min.js"></script>
+    <script src="js/cart.js"></script>
     <title>CoffeeChampions</title>
-</head>
+  </head>
 
-<body>
+  <body>
     <main>
+      <nav id="nav">
+        <h2>CoffeeChampions</h2>
+        <div class="box-nav">
+          <a href="index.html">Home</a>
+          <a href="menu.html">Menu</a>
+          <a href="feedback.html">Feedback</a>
+          <a href="aboutUs.html">About us</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="cart.html" id="currentPage">Cart</a>
+        </div>
+        <a class="button-signLog" href="login.html">SignUp/Login</a>
+      </nav>
 
-        <nav id="nav">
-            <h2>CoffeeChampions</h2>
-            <div class="box-nav">
-                <a href="index.html">Home</a>
-                <a href="menu.html">Menu</a>
-                <a href="feedback.html">Feedback</a>
-                <a href="aboutUs.html">About us</a>
-                <a href="contact.html">Contact Us</a>
-                <a href="cart.html" id="currentPage">Cart</a>
-            </div>
-            <a class="button-signLog" href="login.html">SignUp/Login</a>
-        </nav>
+      <section id="my-cart">
+        <div class="cart-header">
+          <h1>My Cart</h1>
 
+          <p>Pay first, then you can enjoy your drink</p>
+        </div>
 
-        <section id="my-cart">
-            <div class="cart-header">
+        <div class="cart-layout">
+          <div class="cart-items">
+            <h2>Your Orders</h2>
 
-                <h1>My Cart</h1>
+            <ul class="order-list">
+              <li class="order-item">
+                <img src="assets/americanoMenu.jpg" alt="Cappuccino" />
 
-
-                <p>Pay first, then you can enjoy your drink</p>
-            </div>
-
-            <div class="cart-layout">
-
-                <div class="cart-items">
-                    <h2>Your Orders</h2>
-
-                    <ul class="order-list">
-                        <li class="order-item">
-                            <img src="assets/americanoMenu.jpg" alt="Cappuccino">
-
-                            <div class="order-info">
-                                <h3>Cappuccino</h3>
-                                <p>Regular · Hot</p>
-                                <span>Rp20.000</span>
-                            </div>
-
-                            <p class="item-quantity">x1</p>
-                        </li>
-
-                        <li class="order-item">
-                            <img src="assets/butterscotchMenu.jpg" alt="Butterscotch Latte">
-
-                            <div class="order-info">
-                                <h3>Butterscotch Latte</h3>
-                                <p>Regular · Iced</p>
-                                <span>Rp20.000</span>
-                            </div>
-
-                            <p class="item-quantity">x1</p>
-                        </li>
-                    </ul>
-
-
-                    <div class="cart-note">
-                        <label for="order-note">Add Note</label>
-                        <p>Any Note or message for your order?</p>
-
-                        <textarea id="order-note" name="order-note" rows="4"
-                            placeholder="Less sugar...., make my dish delicious"></textarea>
-                    </div>
+                <div class="order-info">
+                  <h3>Cappuccino</h3>
+                  <p>Regular · Hot</p>
+                  <span>Rp20.000</span>
                 </div>
 
+                <div class="quantity-control">
+                  <button type="button" class="quantity-btn">-</button>
+                  <span class="item-quantity">1</span>
+                  <button type="button" class="quantity-btn">+</button>
+                </div>
+              </li>
 
-                <aside class="order-summary">
-                    <h2>Order Summary</h2>
-                    <div class="summary-row">
-                        <span>Americano</span>
-                        <span>Rp20.000</span>
-                    </div>
-                    <div class="summary-row">
-                        <span>Butterscotch Latte</span>
-                        <span>Rp22.000</span>
-                    </div>
-                    <div class="summary-row">
-                        <span>Subtotal</span>
-                        <span>Rp42.000</span>
-                    </div>
-                    <div class="summary-row">
-                        <span>tax 12%</span>
-                        <span>Rp7.020</span>
-                    </div>
-                    <div class="summary-row total-row">
-                        <span>Total</span>
-                        <span>Rp47.020</span>
-                    </div>
+              <li class="order-item">
+                <img
+                  src="assets/butterscotchMenu.jpg"
+                  alt="Butterscotch Latte"
+                />
 
-                    <div class="payment-method">
-                        <label for="payment">Payment Method</label>
+                <div class="order-info">
+                  <h3>Butterscotch Latte</h3>
+                  <p>Regular · Iced</p>
+                  <span>Rp20.000</span>
+                </div>
 
-                        <select id="payment" name="payment" required>
-                            <option value="" disabled selected>
-                                Choose payment method
-                            </option>
-                            <option value="cash">Cash</option>
-                            <option value="qris">QRIS</option>
-                            <option value="ewallet">E-Wallet</option>
-                            <option value="bank">Bank Transfer</option>
-                            <option value="barter">Barter</option>
-                        </select>
-                    </div>
+                <div class="quantity-control">
+                  <button type="button" class="quantity-btn">-</button>
+                  <span class="item-quantity">1</span>
+                  <button type="button" class="quantity-btn">+</button>
+                </div>
+              </li>
+            </ul>
 
-                    <button type="button" class="checkout-button"
-                        onclick="alert('Payment successful'); window.location.href = 'index.html'"">
-                Proceed to Checkout
+            <div class="cart-note">
+              <label for="order-note">Add Note</label>
+              <p>Any Note or message for your order?</p>
+
+              <div class="textarea-wrapper">
+                <textarea
+                  id="order-note"
+                  name="order-note"
+                  maxlength="100"
+                  rows="4"
+                  placeholder="Less sugar...., make my dish delicious"
+                ></textarea>
+
+                <span class="char-counter"></span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="order-summary">
+            <h2>Order Summary</h2>
+            <div class="summary-row">
+              <span>Americano</span>
+              <span>Rp20.000</span>
+            </div>
+            <div class="summary-row">
+              <span>Butterscotch Latte</span>
+              <span>Rp22.000</span>
+            </div>
+            <div class="summary-row">
+              <span>Subtotal</span>
+              <span>Rp42.000</span>
+            </div>
+            <div class="summary-row">
+              <span>tax 12%</span>
+              <span>Rp7.020</span>
+            </div>
+            <div class="summary-row total-row">
+              <span>Total</span>
+              <span>Rp47.020</span>
+            </div>
+
+            <div class="payment-method">
+              <label for="payment">Payment Method</label>
+
+              <select id="payment" name="payment" required>
+                <option value="" disabled selected>
+                  Choose payment method
+                </option>
+                <option value="cash">Cash (Pay at Counter)</option>
+                <option value="qris">QRIS</option>
+                <option value="ewallet">E-Wallet</option>
+                <option value="bank">Bank Transfer</option>
+              </select>
+              <p id="paymentInfo"></p>
+            </div>
+
+            <button type="button" class="checkout-button">
+              Proceed to Checkout
             </button>
 
             <a href=" menu.html" class="continue-shopping">
-                        Continue Shopping
-                        </a>
-                </aside>
-
-            </div>
-        </section>
-
-
+              Continue Shopping
+            </a>
+          </aside>
+        </div>
+      </section>
     </main>
-</body>
-
+  </body>
 </html>

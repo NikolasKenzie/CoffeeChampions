@@ -183,10 +183,15 @@ body {
   margin-bottom: 12px;
 }
 
+.textarea-wrapper {
+  position: relative;
+}
+
 .cart-note textarea {
   width: 100%;
   min-height: 100px;
   padding: 14px;
+  padding-bottom: 30px;
   resize: vertical;
   background-color: #180e06;
   border: 1px solid #59432e;
@@ -203,6 +208,16 @@ body {
 
 .cart-note textarea::placeholder {
   color: #8d7b68;
+}
+
+.char-counter {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  color: #8d7b68;
+  font-family: monospace;
+  font-size: 11px;
+  pointer-events: none;
 }
 
 
@@ -292,7 +307,37 @@ body {
   background-color: whitesmoke;
   background-color: white;
 }
+.quantity-control {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
 
+.quantity-btn {
+    width: 28px;
+    height: 28px;
+    border: 1px solid #59432e;
+    border-radius: 6px;
+    background-color: #180e06;
+    color: #e7c896;
+    font-size: 16px;
+    font-family: monospace;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.quantity-btn:hover {
+    background-color: #e7c896;
+    color: #180e06;
+}
+
+.item-quantity {
+    color: white;
+    font-family: monospace;
+    font-size: 14px;
+    min-width: 12px;
+    text-align: center;
+}
 @media (max-width: 768px) {
   #nav {
     flex-direction: column;

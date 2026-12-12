@@ -28,5 +28,13 @@ $(function () {
       }
     });
 
-    
+  $(".a-forgotPassword").css({
+    cursor: "pointer",
+    color: "orange",
+    "text-decoration": "underline",
+  });
+
+  $(".a-forgotPassword").on("click", function () {
+    window.location.href = 'forgotPassword.html'
+  });
 });
