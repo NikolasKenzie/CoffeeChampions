@@ -282,6 +282,10 @@ body {
   border-bottom: none;
 }
 
+.noResults {
+  display: none;
+  
+}
 @media (max-width: 768px) {
   #nav {
     flex-direction: column;
