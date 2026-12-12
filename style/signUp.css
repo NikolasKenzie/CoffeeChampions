@@ -154,10 +154,7 @@ main {
 
   transition: 250ms ease;
 }
-.submitButton:hover {
-  background-color: #f9ed01;
-  transform: translateY(-2px);
-}
+
 
 .account-text {
   margin-top: 25px;
@@ -193,6 +190,11 @@ main {
 .back-home:hover {
   color: #e7c896;
 }
+
+/* .error-msg-pin,
+.error-msg-password {
+  display: none;
+} */
 
 @media (max-width: 720px) {
   main {

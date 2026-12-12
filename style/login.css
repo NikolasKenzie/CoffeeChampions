@@ -3,6 +3,7 @@
   padding: 0;
   box-sizing: border-box;
   font-family: monospace;
+  outline: none;
 }
 
 body {
@@ -130,9 +131,6 @@ main {
   transition: 250ms ease;
 }
 
-.form-group input:focus {
-  border-color: #e7c896;
-}
 
 #button-login {
   width: 100%;
@@ -190,6 +188,11 @@ main {
 
 .back-home:hover {
   color: #e7c896;
+}
+
+.error-msg-password {
+  display: none;
+  color: red;
 }
 
 @media (max-width: 720px) {
